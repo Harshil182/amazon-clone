@@ -1,0 +1,30 @@
+.card {
+  width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px black;
+  margin: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  display: inline-block;
+  transition: 1s;
+}
+.card img {
+  width: 250px;
+  height: 100px;
+}
+.desc {
+  padding: 15px;
+}
+.desc h2 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+.desc p {
+  margin: 0;
+  color: gray;
+}
+.card:hover {
+  box-shadow: 2px 8px 20px black;
+}

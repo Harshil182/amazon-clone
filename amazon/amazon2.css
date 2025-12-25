@@ -1,0 +1,125 @@
+/* ===== General Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+}
+
+/* ===== Header ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #131921;
+    color: white;
+    padding: 10px 20px;
+    flex-wrap: wrap; /* Small screen पर wrap होगा */
+}
+
+.navbar .logo img {
+    height: 40px;
+}
+
+.search-bar {
+    display: flex;
+    flex: 1;
+    margin: 10px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+}
+
+.search-bar button {
+    background: orange;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* ===== Panels ===== */
+.panel {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: #232f3e;
+    color: white;
+    padding: 10px;
+}
+
+/* ===== Footer Panels ===== */
+.foot-panel3, .foot-panel4 {
+    background-color: #131921;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.foot-panel3 .selectors {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.foot-panel4 .pages {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.foot-panel4 .pages a {
+    color: white;
+    text-decoration: none;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-bar {
+        width: 100%;
+    }
+
+    .panel {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .foot-panel3 .selectors {
+        flex-direction: column;
+    }
+
+    .foot-panel4 .pages {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar .logo img {
+        height: 30px;
+    }
+
+    .search-bar input {
+        font-size: 14px;
+    }
+
+    .panel {
+        padding: 5px;
+    }
+
+    .foot-panel3, .foot-panel4 {
+        font-size: 14px;
+    }
+}

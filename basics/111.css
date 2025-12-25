@@ -1,0 +1,14 @@
+caption{
+     color: blue;
+    text-align: center
+}
+caption{
+     color: red ;
+    text-align: center
+}
+th{
+    border: 3px solid black;
+}
+td{
+    border: 2px solid black;
+}
